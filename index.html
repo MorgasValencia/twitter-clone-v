@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Twitter Clone</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0"
+    />
+  </head>
+  <body>
+    <div class="app-container">
+      <!-------Sidebar Navigation ------------>
+      <nav class="sidebar">
+        <div class="sidebar-top-group">
+          <div class="logo-wrapper">
+            <span class="logo-icon">𝕏</span>
+          </div>
+
+          <div class="nav-links">
+            <div class="nav-item active">
+              <span class="material-symbols-outlined">home</span>
+              <span class="nav-label">Home</span>
+            </div>
+            <div class="nav-item">
+              <span class="material-symbols-outlined">search</span>
+              <span class="nav-label">Explore</span>
+            </div>
+            <div class="nav-item">
+              <span class="material-symbols-outlined">notifications</span>
+              <span class="nav-label">Notifications</span>
+            </div>
+            <div class="nav-item">
+              <span class="material-symbols-outlined">mail</span>
+              <span class="nav-label">Chat</span>
+            </div>
+            <div class="nav-item">
+              <span class="material-symbols-outlined">rocket_launch</span>
+              <span class="nav-label">Grok</span>
+            </div>
+            <div class="nav-item">
+              <span class="material-symbols-outlined">bookmark</span>
+              <span class="nav-label">Bookmarks</span>
+            </div>
+            <div class="nav-item">
+              <span class="material-symbols-outlined">rocket_launch</span>
+              <span class="nav-label">Creator Studio</span>
+            </div>
+            <!-- Premium nav item with badge -->
+            <div class="nav-item">
+              <span class="logo-icon nav-x-icon">𝕏</span>
+              <span class="nav-label"
+                >Premium <span class="nav-badge">50% off</span></span
+              >
+            </div>
+            <div class="nav-item">
+              <span class="material-symbols-outlined">person</span>
+              <span class="nav-label">Profile</span>
+            </div>
+            <div class="nav-item">
+              <span class="material-symbols-outlined">more_horiz</span>
+              <span class="nav-label">More</span>
+            </div>
+          </div>
+
+          <button class="btn-post">Post</button>
+        </div>
+
+        <!-- Profile mini card at bottom -->
+        <div class="profile-mini-card">
+          <div class="profile-img"></div>
+          <div class="profile-details">
+            <span class="profile-name">Morgas</span>
+            <span class="profile-handle">@MorgasValencia</span>
+          </div>
+          <span class="material-symbols-outlined profile-more-icon"
+            >more_horiz</span
+          >
+        </div>
+      </nav>
+      <!--------------------- Twitter Feed --------------------->
+      <main class="feed">
+        <header class="feed-header">
+          <div class="header-tabs">
+            <div class="tab active"><span>For you</span></div>
+            <div class="tab"><span>Following</span></div>
+          </div>
+        </header>
+
+        <!-- Tweet Composer -->
+        <section class="tweet-composer">
+          <div class="composer-profile-img"></div>
+          <div class="composer-body">
+            <div
+              class="composer-input"
+              contenteditable="true"
+              data-placeholder="What's happening?"
+            ></div>
+
+            <div class="composer-audience">
+              <span class="material-symbols-outlined audience-icon"
+                >public</span
+              >
+              <span class="audience-text">Everyone can reply</span>
+            </div>
+            <div class="composer-toolbar">
+  <div class="composer-icons">
+    <span class="material-symbols-outlined">image</span>
+    <span class="material-symbols-outlined">gif_box</span>
+    <span class="material-symbols-outlined">poll</span>
+    <span class="material-symbols-outlined">sentiment_satisfied</span>
+    <span class="material-symbols-outlined">schedule</span>
+    <span class="material-symbols-outlined">location_on</span>
+  </div>
+  <div class="composer-button-container">
+    <button class="btn-post-small" disabled>Post</button>
+  </div>
+</div>
+        </section>
+        <div class="show-posts-bar">
+          <span>Show 875 posts</span>
+        </div>
+
+        <!-- Timeline / Tweet Feed -->
+        <section class="timeline">
+          <!-- Tweet Card 1 -->
+          <article class="tweet-card">
+  <div class="tweet-avatar">
+    <div class="tweet-avatar-img avatar-blue"></div>
+  </div>
+  <div class="tweet-body">
+    <div class="tweet-header">
+      <div class="tweet-user-info">
+        <span class="tweet-name">MSIZI 🇿🇦</span>
+        <span class="material-symbols-outlined tweet-verified">verified</span>
+        <span class="tweet-handle">@msiziworld</span>
+        <span class="tweet-dot">·</span>
+        <span class="tweet-time">22h</span>
+      </div>
+      <span class="material-symbols-outlined tweet-more">more_horiz</span>
+    </div>
+    <p class="tweet-text">
+      Guys, be careful when you're using ATMs<br />
+      They scammed this lady 💔💔 all her salary gone 💔
+    </p>
+    <div class="tweet-media video-thumb">
+      <div class="video-overlay">
+        <div class="play-btn">
+          <span class="material-symbols-outlined">play_arrow</span>
+        </div>
+        <span class="video-duration">1:16</span>
+      </div>
+    </div>
+    <!--TWEET ACTIONS -->
+    <div class="tweet-actions">
+  <div class="tweet-action">
+    <span class="material-symbols-outlined">chat_bubble_outline</span>
+    <span>402</span>
+  </div>
+  <div class="tweet-action retweet">
+    <span class="material-symbols-outlined">repeat</span>
+    <span>2K</span>
+  </div>
+  <div class="tweet-action like">
+    <input type="checkbox" id="like-1" class="like-input" />
+    <label for="like-1">
+      <span class="material-symbols-outlined like-icon">favorite_border</span>
+    </label>
+    <span class="like-count">6.7K</span>
+  </div>
+  <div class="tweet-action">
+    <span class="material-symbols-outlined">bar_chart</span>
+    <span>753K</span>
+  </div>
+
+  <!-- Right icons: bookmark and share -->
+  <div class="tweet-action">
+    <span class="material-symbols-outlined">bookmark_border</span>
+  </div>
+  <div class="tweet-action">
+    <span class="material-symbols-outlined">share</span>
+  </div>
+</div>
+</article>
+
+          <!-- Tweet Card 2 -->
+          <article class="tweet-card">
+  <div class="tweet-avatar">
+    <div class="tweet-avatar-img avatar-pink"></div>
+  </div>
+  <div class="tweet-body">
+    <div class="tweet-header">
+      <div class="tweet-user-info">
+        <span class="tweet-name">DMN4ever 🥹</span>
+        <span class="material-symbols-outlined tweet-verified">verified</span>
+        <span class="tweet-handle">@DMN4ever</span>
+        <span class="tweet-dot">·</span>
+        <span class="tweet-time">Mar 26</span>
+      </div>
+      <span class="material-symbols-outlined tweet-more">more_horiz</span>
+    </div>
+    <p class="tweet-text">
+      The only way to beat the Capitec ATM line in South Africa! 😭
+    </p>
+    <div class="tweet-media img-thumb-red"></div>
+    <!--TWEET ACTIONS -->
+    <div class="tweet-actions">
+  <!-- Left group: reply · retweet · like · views -->
+  <div class="tweet-action">
+    <span class="material-symbols-outlined">chat_bubble_outline</span>
+    <span>255</span>
+  </div>
+  <div class="tweet-action retweet">
+    <span class="material-symbols-outlined">repeat</span>
+    <span>1.2K</span>
+  </div>
+  <div class="tweet-action like">
+    <input type="checkbox" id="like-1" class="like-input" />
+    <label for="like-1">
+      <span class="material-symbols-outlined like-icon">favorite_border</span>
+    </label>
+    <span class="like-count">7.2K</span>
+  </div>
+  <div class="tweet-action">
+    <span class="material-symbols-outlined">bar_chart</span>
+    <span>669K</span>
+  </div>
+
+  <!-- Right icons: bookmark and share -->
+  <div class="tweet-action">
+    <span class="material-symbols-outlined">bookmark_border</span>
+  </div>
+  <div class="tweet-action">
+    <span class="material-symbols-outlined">share</span>
+  </div>
+</div>
+</article>
+          <!-- Tweet Card 3 — text only -->
+         <article class="tweet-card">
+  <div class="tweet-avatar">
+    <div class="tweet-avatar-img avatar-green"></div>
+  </div>
+  <div class="tweet-body">
+    <div class="tweet-header">
+      <div class="tweet-user-info">
+        <span class="tweet-name">Valencia Tech</span>
+        <span class="material-symbols-outlined tweet-verified">verified</span>
+        <span class="tweet-handle">@valencia_tech</span>
+        <span class="tweet-dot">·</span>
+        <span class="tweet-time">2h</span>
+      </div>
+      <span class="material-symbols-outlined tweet-more">more_horiz</span>
+    </div>
+    <p class="tweet-text">
+      South African graduates: stop applying to 100 jobs and getting
+      ghosted. Start building digital skills that pay. Here's your
+      2025 roadmap 🧵
+    </p>
+    <!--TWEET ACTIONS -->
+    <div class="tweet-actions">
+  <!-- Left group: reply · retweet · like · views -->
+  <div class="tweet-action">
+    <span class="material-symbols-outlined">chat_bubble_outline</span>
+    <span>100</span>
+  </div>
+  <div class="tweet-action retweet">
+    <span class="material-symbols-outlined">repeat</span>
+    <span>70</span>
+  </div>
+  <div class="tweet-action like">
+    <input type="checkbox" id="like-1" class="like-input" />
+    <label for="like-1">
+      <span class="material-symbols-outlined like-icon">favorite_border</span>
+    </label>
+    <span class="like-count">1.3K</span>
+  </div>
+  <div class="tweet-action">
+    <span class="material-symbols-outlined">bar_chart</span>
+    <span>10.3K</span>
+  </div>
+
+  <!-- Right icons: bookmark and share -->
+  <div class="tweet-action">
+    <span class="material-symbols-outlined">bookmark_border</span>
+  </div>
+  <div class="tweet-action right-icon">
+    <span class="material-symbols-outlined">share</span>
+  </div>
+</div>
+</article>
+        </section>
+      </main>
+
+      <!-- Right Sidebar (Aside)  -->
+      <aside class="widgets">
+        <!-- Search Bar  -->
+        <div class="search-wrapper">
+          <div class="search-bar">
+            <span class="material-symbols-outlined">search</span>
+            <input type="text" placeholder="Search" />
+          </div>
+        </div>
+
+        <!-- Premium Card -->
+        <div class="widget-card premium-card">
+          <div class="premium-header">
+            <h2>Subscribe to Premium</h2>
+            <span class="badge-discount">50% off</span>
+          </div>
+          <p class="premium-desc">
+            Get rid of ads, see your analytics, boost your replies and unlock
+            20+ features.
+          </p>
+          <div class="premium-btn-wrap">
+            <button class="btn-subscribe-blue">Subscribe</button>
+          </div> 
+        </div>
+
+        <!-- Today's News -->
+        <div class="widget-card">
+          <div class="card-header">
+            <h2>Today's News</h2>
+            <span class="material-symbols-outlined close-icon">close</span>
+          </div>
+
+          <div class="news-item">
+            <div class="news-text">
+              <h3 class="news-headline">
+                Bafana Bafana Gear Up for Panama Friendly in Durban
+              </h3>
+              <div class="news-meta">
+                <span class="meta-text">2 days ago · Sports · 8,520 posts</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="news-item">
+            <div class="news-text">
+              <h3 class="news-headline">
+                South African Police Arrest Two Men for Drugging, Assaulting
+                Women and Sharing ...
+              </h3>
+              <div class="news-meta">
+                <div class="mini-avatars">
+                  <div class="avatar-circle av1"></div>
+                  <div class="avatar-circle av2"></div>
+                  <div class="avatar-circle av3"></div>
+                </div>
+                <span class="meta-text">Trending now · News · 148 posts</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="news-item">
+            <div class="news-text">
+              <h3 class="news-headline">
+                South Africans March in Durban Demanding End to Illegal
+                Immigration
+              </h3>
+              <div class="news-meta">
+                <div class="mini-avatars">
+                  <div class="avatar-circle av1"></div>
+                  <div class="avatar-circle av2"></div>
+                </div>
+                <span class="meta-text">2 days ago · Other · 59.1K posts</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- What's Happening / Trending -->
+        <div class="widget-card">
+          <div class="card-header">
+            <h2>What's happening</h2>
+          </div>
+
+          <div class="trend-item">
+            <div class="trend-left">
+              <div class="trend-top">
+                <span class="trend-category">Trending in South Africa</span>
+                <span class="material-symbols-outlined more-icon"
+                  >more_horiz</span
+                >
+              </div>
+              <div class="trend-name">Ghost Lady</div>
+              <div class="trend-posts">Trending</div>
+            </div>
+          </div>
+
+          <div class="trend-item">
+            <div class="trend-left">
+              <div class="trend-top">
+                <span class="trend-category">Trending in South Africa</span>
+                <span class="material-symbols-outlined more-icon"
+                  >more_horiz</span
+                >
+              </div>
+              <div class="trend-name">Mbali</div>
+              <div class="trend-posts">5,200 posts</div>
+            </div>
+          </div>
+
+          <div class="trend-item">
+            <div class="trend-left">
+              <div class="trend-top">
+                <span class="trend-category">Politics · Trending</span>
+                <span class="material-symbols-outlined more-icon"
+                  >more_horiz</span
+                >
+              </div>
+              <div class="trend-name">MaCele</div>
+              <div class="trend-posts">12.4K posts</div>
+            </div>
+          </div>
+
+          <a href="#" class="show-more">Show more</a>
+        </div>
+
+        <!-- Who to Follow -->
+        <div class="widget-card">
+          <div class="card-header">
+            <h2>Who to follow</h2>
+          </div>
+
+          <div class="follow-item">
+            <div class="follow-avatar fa-blue"></div>
+            <div class="follow-details">
+              <div class="follow-user">
+                <span class="follow-name">Sandile Swana</span>
+                <span class="material-symbols-outlined verified-icon"
+                  >verified</span
+                >
+              </div>
+              <span class="follow-handle">@sandileswana</span>
+            </div>
+            <button class="btn-follow">Follow</button>
+          </div>
+
+          <div class="follow-item">
+            <div class="follow-avatar fa-red"></div>
+            <div class="follow-details">
+              <div class="follow-user">
+                <span class="follow-name">eNCA</span>
+                <span class="material-symbols-outlined verified-icon"
+                  >verified</span
+                >
+              </div>
+              <span class="follow-handle">@eNCA</span>
+            </div>
+            <button class="btn-follow">Follow</button>
+          </div>
+
+          <a href="#" class="show-more">Show more</a>
+        </div>
+
+        <!-- Footer links -->
+        <div class="widget-footer">
+          <a href="#">Terms of Service |</a>
+          <a href="#">Privacy Policy |</a>
+          <a href="#">Cookie Policy |</a>
+          <a href="#">Accessibility |</a>
+          <a href="#">Ads info |</a>
+          <a href="#">More ···</a>
+          <span> &#169;2026 X Corp.</span>
+        </div>
+      </aside>
+    </div>
+  </body>
+</html>
